@@ -1,0 +1,7 @@
+fetch('add_player.php', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ name: "YeniOyuncu", adminPassword: "1234" })
+})
+.then(res => res.json())
+.then(data => console.log(data));
