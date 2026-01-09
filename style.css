@@ -1,0 +1,32 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #222;
+    color: #fff;
+    text-align: center;
+}
+#admin-panel {
+    background: #333;
+    padding: 20px;
+    margin: 20px auto;
+    width: 300px;
+    border-radius: 8px;
+}
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    background: #4caf50;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+ul {
+    list-style: none;
+    padding: 0;
+}
+li {
+    background: #444;
+    margin: 5px;
+    padding: 10px;
+    border-radius: 5px;
+}

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Klan Paneli</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Klan Paneli</h1>
+    <div id="admin-panel" style="display:none;">
+        <h2>Yönetim Paneli</h2>
+        <button onclick="addPlayer()">Oyuncu Ekle</button>
+    </div>
+    <div id="players">
+        <h2>Oyuncular</h2>
+        <ul id="player-list"></ul>
+    </div>
+    <button onclick="loginAsAdmin()">Yönetici Girişi</button>
+    <script src="script.js"></script>
+</body>
+</html>
